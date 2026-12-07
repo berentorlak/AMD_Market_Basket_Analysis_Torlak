@@ -1,0 +1,4 @@
+data/
+*.zip
+baskets*.txt
+.ipynb_checkpoints/
